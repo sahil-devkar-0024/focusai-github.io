@@ -1,0 +1,1762 @@
+{
+  "06ebcc0f": {
+    "id": "06ebcc0f",
+    "material": "General Study",
+    "started_at": "2026-05-15T15:44:12.085798",
+    "ended_at": "2026-05-15T15:47:40.460009",
+    "status": "completed",
+    "ticks": [
+      {
+        "ts": 1778840250.5530527,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840250.751976,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840250.9519992,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840251.1482952,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840251.3462887,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840251.5505288,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840251.7573164,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840251.9613378,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840252.1607628,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840252.34865,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840252.5563834,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840252.747465,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840252.9496803,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840253.144526,
+        "score": 27.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840253.34286,
+        "score": 27.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840253.5368912,
+        "score": 24.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840253.7557015,
+        "score": 24.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840253.9551406,
+        "score": 24.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840254.1412036,
+        "score": 21.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840254.3450625,
+        "score": 21.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840254.5577555,
+        "score": 21.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840254.756781,
+        "score": 21.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840254.9663014,
+        "score": 21.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840255.1543903,
+        "score": 24.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840255.3487008,
+        "score": 24.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840255.559964,
+        "score": 27.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840255.7473621,
+        "score": 27.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840255.9543056,
+        "score": 27.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840256.1561594,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840256.3456795,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840256.5524626,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840256.75578,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840256.953631,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840257.1679728,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840257.341905,
+        "score": 27.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840257.5531652,
+        "score": 27.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840257.749426,
+        "score": 27.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840257.9505756,
+        "score": 27.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840258.1550097,
+        "score": 27.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840258.3474638,
+        "score": 27.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840258.5456438,
+        "score": 27.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840258.7534976,
+        "score": 27.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840258.9615457,
+        "score": 27.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840259.1605325,
+        "score": 27.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840259.3501475,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840259.558811,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840259.753269,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840259.9489124,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840260.1547735,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778840260.3508348,
+        "score": 30.0,
+        "focused": false
+      }
+    ],
+    "distraction_events": [
+      1778840052.743625
+    ],
+    "recovery_events": [],
+    "blink_count": 98,
+    "total_frames": 1041,
+    "focused_frames": 0,
+    "focus_rate": 0.0,
+    "avg_score": 27.9,
+    "duration_secs": 208,
+    "distractions": 1
+  },
+  "574b8642": {
+    "id": "574b8642",
+    "material": "Chapter-2-2_1778841565.pdf",
+    "started_at": "2026-05-15T16:10:14.816075",
+    "ended_at": "2026-05-15T16:11:36.732286",
+    "status": "completed",
+    "ticks": [
+      {
+        "ts": 1778841686.879939,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841687.0770648,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841687.2727342,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841687.4766238,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841687.680561,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841687.877986,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841688.0779476,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841688.2777028,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841688.4815667,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841688.6734736,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841688.8850803,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841689.073209,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841689.2814865,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841689.4878955,
+        "score": 42.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841689.6872768,
+        "score": 48.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841689.877303,
+        "score": 54.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841690.089365,
+        "score": 54.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841690.290778,
+        "score": 54.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841690.4797404,
+        "score": 60.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841690.6780427,
+        "score": 66.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841690.8816395,
+        "score": 66.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841691.0796053,
+        "score": 66.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841691.2795506,
+        "score": 66.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841691.4689128,
+        "score": 60.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841691.6794605,
+        "score": 54.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841691.8846364,
+        "score": 48.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841692.0790417,
+        "score": 54.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841692.2805758,
+        "score": 60.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841692.4824762,
+        "score": 60.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841692.6797304,
+        "score": 54.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841692.8840265,
+        "score": 54.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841693.0794296,
+        "score": 54.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841693.287226,
+        "score": 60.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841693.4847481,
+        "score": 60.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841693.686761,
+        "score": 66.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841693.8850074,
+        "score": 66.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841694.0846963,
+        "score": 60.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841694.2889605,
+        "score": 54.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841694.4829693,
+        "score": 48.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841694.683373,
+        "score": 54.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841694.8939345,
+        "score": 54.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841695.096644,
+        "score": 60.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841695.2866492,
+        "score": 60.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841695.479395,
+        "score": 60.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841695.6760395,
+        "score": 60.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841695.885113,
+        "score": 66.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841696.0810273,
+        "score": 72.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841696.2912047,
+        "score": 72.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841696.4787388,
+        "score": 72.0,
+        "focused": false
+      },
+      {
+        "ts": 1778841696.6696181,
+        "score": 66.0,
+        "focused": false
+      }
+    ],
+    "distraction_events": [
+      1778841615.174949
+    ],
+    "recovery_events": [],
+    "blink_count": 120,
+    "total_frames": 409,
+    "focused_frames": 0,
+    "focus_rate": 0.0,
+    "avg_score": 66.1,
+    "duration_secs": 81,
+    "distractions": 1
+  },
+  "050bddb1": {
+    "id": "050bddb1",
+    "material": "Screenshot_2026-05-15_152715_1778839729.png",
+    "started_at": "2026-05-15T16:23:35.569725",
+    "ended_at": "2026-05-15T16:23:39.125282",
+    "status": "completed",
+    "ticks": [
+      {
+        "ts": 1778842416.1361947,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842416.250189,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842416.2676198,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842416.4505692,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842416.634894,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842416.8394566,
+        "score": 33.3,
+        "focused": false
+      },
+      {
+        "ts": 1778842417.0442684,
+        "score": 32.9,
+        "focused": false
+      },
+      {
+        "ts": 1778842417.2363107,
+        "score": 35.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842417.446098,
+        "score": 34.4,
+        "focused": false
+      },
+      {
+        "ts": 1778842417.6291945,
+        "score": 31.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842417.830191,
+        "score": 28.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842418.0341167,
+        "score": 25.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842418.2322066,
+        "score": 25.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842418.4363317,
+        "score": 25.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842418.6250043,
+        "score": 22.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842418.8257995,
+        "score": 17.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842419.0327845,
+        "score": 19.0,
+        "focused": false
+      }
+    ],
+    "distraction_events": [
+      1778842416.1361947
+    ],
+    "recovery_events": [],
+    "blink_count": 3,
+    "total_frames": 17,
+    "focused_frames": 0,
+    "focus_rate": 0.0,
+    "avg_score": 28.1,
+    "duration_secs": 3,
+    "distractions": 1
+  },
+  "14cdf965": {
+    "id": "14cdf965",
+    "material": "Screenshot_2026-05-15_152715_1778839729.png",
+    "started_at": "2026-05-15T16:23:53.150004",
+    "ended_at": "2026-05-15T16:23:56.281314",
+    "status": "completed",
+    "ticks": [
+      {
+        "ts": 1778842433.4695606,
+        "score": 23.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842433.6159778,
+        "score": 23.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842433.817554,
+        "score": 32.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842434.0135772,
+        "score": 41.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842434.2140446,
+        "score": 44.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842434.4180253,
+        "score": 50.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842434.6074948,
+        "score": 56.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842434.8126748,
+        "score": 65.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842435.0138717,
+        "score": 74.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842435.223845,
+        "score": 72.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842435.4134126,
+        "score": 66.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842435.616571,
+        "score": 72.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842435.821526,
+        "score": 72.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842436.0185044,
+        "score": 72.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842436.2118428,
+        "score": 78.0,
+        "focused": false
+      }
+    ],
+    "distraction_events": [
+      1778842433.4695606
+    ],
+    "recovery_events": [],
+    "blink_count": 6,
+    "total_frames": 15,
+    "focused_frames": 0,
+    "focus_rate": 0.0,
+    "avg_score": 56.0,
+    "duration_secs": 3,
+    "distractions": 1
+  },
+  "d5e45b4b": {
+    "id": "d5e45b4b",
+    "material": "Screenshot_2026-05-15_152715_1778839729.png",
+    "started_at": "2026-05-15T16:24:08.244605",
+    "ended_at": "2026-05-15T16:24:08.952475",
+    "status": "completed",
+    "ticks": [
+      {
+        "ts": 1778842448.512747,
+        "score": 69.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842448.707968,
+        "score": 60.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842448.9001396,
+        "score": 51.0,
+        "focused": false
+      }
+    ],
+    "distraction_events": [
+      1778842448.512747
+    ],
+    "recovery_events": [],
+    "blink_count": 6,
+    "total_frames": 3,
+    "focused_frames": 0,
+    "focus_rate": 0.0,
+    "avg_score": 60.0,
+    "duration_secs": 0,
+    "distractions": 1
+  },
+  "d29b7f4d": {
+    "id": "d29b7f4d",
+    "material": "Screenshot_2026-05-15_152715_1778839729.png",
+    "started_at": "2026-05-15T16:24:10.525087",
+    "ended_at": "2026-05-15T16:24:16.409787",
+    "status": "completed",
+    "ticks": [
+      {
+        "ts": 1778842450.8529768,
+        "score": 51.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842450.9910848,
+        "score": 57.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842451.1929078,
+        "score": 63.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842451.3996515,
+        "score": 63.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842451.5895424,
+        "score": 57.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842451.7814856,
+        "score": 53.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842451.9745746,
+        "score": 44.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842452.1867316,
+        "score": 53.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842452.403993,
+        "score": 62.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842452.583615,
+        "score": 62.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842452.779697,
+        "score": 53.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842452.9852443,
+        "score": 47.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842453.1814613,
+        "score": 38.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842453.3961232,
+        "score": 38.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842453.5982637,
+        "score": 44.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842453.7900572,
+        "score": 48.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842454.0099638,
+        "score": 57.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842454.1996734,
+        "score": 57.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842454.4003038,
+        "score": 57.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842454.5940754,
+        "score": 66.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842454.7919307,
+        "score": 75.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842454.996745,
+        "score": 81.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842455.1945071,
+        "score": 90.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842455.393778,
+        "score": 90.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842455.5894446,
+        "score": 84.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842455.7855716,
+        "score": 84.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842455.9808998,
+        "score": 84.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842456.1845195,
+        "score": 78.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842456.3897495,
+        "score": 72.0,
+        "focused": false
+      }
+    ],
+    "distraction_events": [
+      1778842450.8529768
+    ],
+    "recovery_events": [],
+    "blink_count": 10,
+    "total_frames": 29,
+    "focused_frames": 0,
+    "focus_rate": 0.0,
+    "avg_score": 62.3,
+    "duration_secs": 5,
+    "distractions": 1
+  },
+  "98dfde88": {
+    "id": "98dfde88",
+    "material": "Screenshot_2026-05-15_152715_1778839729.png",
+    "started_at": "2026-05-15T16:24:18.904406",
+    "ended_at": "2026-05-15T16:24:19.541247",
+    "status": "completed",
+    "ticks": [
+      {
+        "ts": 1778842459.1812394,
+        "score": 66.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842459.3735511,
+        "score": 66.0,
+        "focused": false
+      }
+    ],
+    "distraction_events": [
+      1778842459.1812394
+    ],
+    "recovery_events": [],
+    "blink_count": 10,
+    "total_frames": 2,
+    "focused_frames": 0,
+    "focus_rate": 0.0,
+    "avg_score": 66.0,
+    "duration_secs": 0,
+    "distractions": 1
+  },
+  "6c84277a": {
+    "id": "6c84277a",
+    "material": "Screenshot_2026-05-15_152715_1778839729.png",
+    "started_at": "2026-05-15T16:25:02.725657",
+    "ended_at": "2026-05-15T16:25:54.403399",
+    "status": "completed",
+    "ticks": [
+      {
+        "ts": 1778842544.5781555,
+        "score": 62.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842544.7763164,
+        "score": 62.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842544.979388,
+        "score": 62.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842545.1809773,
+        "score": 66.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842545.3781223,
+        "score": 64.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842545.5772185,
+        "score": 58.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842545.7693613,
+        "score": 53.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842545.9746764,
+        "score": 48.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842546.1767795,
+        "score": 48.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842546.3746269,
+        "score": 42.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842546.5801008,
+        "score": 42.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842546.775789,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842546.9826968,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842547.177865,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842547.379422,
+        "score": 42.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842547.577297,
+        "score": 48.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842547.7809532,
+        "score": 57.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842547.979215,
+        "score": 66.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842548.1766121,
+        "score": 72.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842548.3777099,
+        "score": 78.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842548.5784416,
+        "score": 78.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842548.7760828,
+        "score": 78.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842548.9745722,
+        "score": 72.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842549.179865,
+        "score": 68.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842549.3804753,
+        "score": 68.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842549.5786417,
+        "score": 68.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842549.7713392,
+        "score": 68.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842549.9736378,
+        "score": 68.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842550.1794944,
+        "score": 62.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842550.3807821,
+        "score": 62.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842550.5813046,
+        "score": 68.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842550.777389,
+        "score": 74.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842550.981199,
+        "score": 80.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842551.177539,
+        "score": 84.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842551.3756998,
+        "score": 84.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842551.5782256,
+        "score": 84.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842551.7784536,
+        "score": 84.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842551.9845152,
+        "score": 84.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842552.1812384,
+        "score": 90.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842552.3753061,
+        "score": 90.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842552.5766778,
+        "score": 90.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842552.7756293,
+        "score": 90.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842552.9725854,
+        "score": 90.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842553.1903973,
+        "score": 90.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842553.3771574,
+        "score": 90.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842553.5740979,
+        "score": 90.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842553.7748199,
+        "score": 90.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842553.9824193,
+        "score": 90.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842554.1829054,
+        "score": 90.0,
+        "focused": false
+      },
+      {
+        "ts": 1778842554.3778524,
+        "score": 90.0,
+        "focused": false
+      }
+    ],
+    "distraction_events": [
+      1778842502.9716754
+    ],
+    "recovery_events": [],
+    "blink_count": 28,
+    "total_frames": 258,
+    "focused_frames": 0,
+    "focus_rate": 0.0,
+    "avg_score": 36.2,
+    "duration_secs": 51,
+    "distractions": 1
+  },
+  "50bdd22a": {
+    "id": "50bdd22a",
+    "material": "General Study",
+    "started_at": "2026-05-16T22:39:49.205675",
+    "ended_at": "2026-05-16T22:39:58.602919",
+    "status": "completed",
+    "ticks": [
+      {
+        "ts": 1778951390.167805,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951390.5966198,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951390.6384094,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951390.7735493,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951390.9435823,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951391.1552198,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951391.175074,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951391.1832592,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951391.2122724,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951391.3383489,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951391.5309465,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951391.7150927,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951391.9086285,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951392.0919275,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951392.303835,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951392.5157607,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951392.6941657,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951392.8881876,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951393.0860388,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951393.2819014,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951393.5012524,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951393.7215996,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951393.9018693,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951394.097803,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951394.310964,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951394.502516,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951394.6929715,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951394.9213743,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951395.1147423,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951395.2919097,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951395.493216,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951395.7017992,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951395.903424,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951396.1033614,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951396.3047798,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951396.5145276,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951396.694415,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951396.8892443,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951397.0892243,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951397.2962499,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951397.5151694,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951397.7037568,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951397.903232,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951398.113783,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951398.2936375,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951398.4957027,
+        "score": 30.0,
+        "focused": false
+      }
+    ],
+    "distraction_events": [
+      1778951390.167805
+    ],
+    "recovery_events": [],
+    "blink_count": 1,
+    "total_frames": 46,
+    "focused_frames": 0,
+    "focus_rate": 0.0,
+    "avg_score": 30.0,
+    "duration_secs": 9,
+    "distractions": 1
+  },
+  "846199ea": {
+    "id": "846199ea",
+    "material": "Screenshot_2026-05-15_152715_1778839729.png",
+    "started_at": "2026-05-16T22:40:30.149551",
+    "ended_at": "2026-05-16T22:40:38.306762",
+    "status": "completed",
+    "ticks": [
+      {
+        "ts": 1778951433.3271046,
+        "score": 42.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951433.4514217,
+        "score": 42.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951433.7571423,
+        "score": 42.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951433.8932512,
+        "score": 48.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951433.8954337,
+        "score": 48.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951433.9590468,
+        "score": 48.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951434.0689104,
+        "score": 54.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951434.1499362,
+        "score": 60.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951434.1739833,
+        "score": 60.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951434.286862,
+        "score": 54.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951434.329972,
+        "score": 48.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951434.3386483,
+        "score": 48.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951434.5219216,
+        "score": 48.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951434.6364834,
+        "score": 42.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951434.697373,
+        "score": 42.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951434.8358338,
+        "score": 42.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951434.9857962,
+        "score": 42.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951435.0310626,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951435.1785905,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951435.1804812,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951435.3610513,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951435.46029,
+        "score": 42.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951435.5467377,
+        "score": 42.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951435.6742814,
+        "score": 42.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951435.7812567,
+        "score": 48.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951436.0662339,
+        "score": 48.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951436.0707724,
+        "score": 42.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951436.115375,
+        "score": 42.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951436.2112353,
+        "score": 42.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951436.24847,
+        "score": 42.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951436.291214,
+        "score": 48.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951436.4396684,
+        "score": 42.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951436.477013,
+        "score": 42.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951436.6366348,
+        "score": 42.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951436.7055607,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951436.8434305,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951436.938796,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951437.1519172,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951437.2456384,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951437.352009,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951437.50185,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951437.5334046,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951437.6931822,
+        "score": 30.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951437.7919621,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951437.9342341,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951437.9627252,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951438.0581317,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951438.09762,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951438.145295,
+        "score": 36.0,
+        "focused": false
+      },
+      {
+        "ts": 1778951438.1623619,
+        "score": 36.0,
+        "focused": false
+      }
+    ],
+    "distraction_events": [
+      1778951430.4242587
+    ],
+    "recovery_events": [],
+    "blink_count": 9,
+    "total_frames": 69,
+    "focused_frames": 0,
+    "focus_rate": 0.0,
+    "avg_score": 38.4,
+    "duration_secs": 8,
+    "distractions": 1
+  }
+}
